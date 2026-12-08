@@ -1,4 +1,4 @@
-# AI Photo Object Editor
+# AI Photo Editor
 
 Full-stack AI image editing platform. Detect or segment an object in a photo, then remove or replace it — via classical inpainting or diffusion-based generation — with heavy ML work running asynchronously and every inference call tracked in MLflow.
 
